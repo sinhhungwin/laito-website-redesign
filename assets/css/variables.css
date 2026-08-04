@@ -1,0 +1,22 @@
+:root {
+  --color-ink: #20201e;
+  --color-text: #33322f;
+  --color-muted: #706d66;
+  --color-background: #f6f3ed;
+  --color-background-soft: #eee9df;
+  --color-surface: #fff;
+  --color-accent: #e66a2c;
+  --color-accent-dark: #b84818;
+  --color-accent-soft: #f7dfd2;
+  --color-success: #3f6955;
+  --color-border: #dcd7cd;
+  --container-width: 1200px;
+  --container-narrow: 760px;
+  --radius-small: 8px;
+  --radius-medium: 16px;
+  --radius-large: 28px;
+  --shadow-soft: 0 16px 40px rgba(32, 32, 30, .08);
+  --font-heading: "Fraunces", Georgia, serif;
+  --font-body: "DM Sans", Arial, sans-serif;
+  --header-height: 78px;
+}

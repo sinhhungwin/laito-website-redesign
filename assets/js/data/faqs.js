@@ -1,0 +1,27 @@
+window.LAITO_DATA = window.LAITO_DATA || {};
+window.LAITO_DATA.faqs = [
+  ["Timing", "Can you make glasses on the same day?", "Many single-vision prescriptions can be ready the same day, sometimes in around two hours. Timing depends on your prescription, lens choice and stock. Message us first for a realistic estimate."],
+  ["Timing", "How long do single-vision lenses take?", "Common prescriptions may take a few hours. Stronger or customised prescriptions need longer; we will confirm before you order."],
+  ["Timing", "How long do progressive lenses take?", "Progressive lenses are customised and normally take longer than single-vision lenses. Send your prescription and travel dates so we can check options."],
+  ["Timing", "I am leaving Hanoi tomorrow. Can you help?", "Possibly. Tell us when you leave and share your prescription. We will be honest about what can be completed safely in time."],
+  ["Timing", "Can you deliver to my hotel?", "Yes, hotel delivery in central Hanoi can usually be arranged after your order is checked and completed."],
+  ["Prescription & eye test", "Do I need to bring my prescription?", "No. Bring it if you have it, or we can check your current glasses and provide an in-store vision test when appropriate."],
+  ["Prescription & eye test", "Can you copy the prescription from my current glasses?", "We can measure your current lenses as a useful reference, then discuss whether an updated vision check would be better."],
+  ["Prescription & eye test", "Do you provide an eye test?", "Yes, we offer an in-store vision test for making glasses. Walk-ins are welcome, subject to availability."],
+  ["Prescription & eye test", "Is this a full medical eye examination?", "No. Our vision test helps determine a glasses prescription; it does not replace a medical eye examination by an ophthalmologist."],
+  ["Prescription & eye test", "Can you make high-prescription lenses?", "We offer thinner high-index options for many strong prescriptions. Availability and timing depend on your exact prescription."],
+  ["Products & lenses", "Can you put new lenses in my existing frame?", "Often, yes. We first inspect the frame because older, brittle or damaged frames can carry extra risk during fitting."],
+  ["Products & lenses", "Can you make prescription sunglasses?", "Yes. We can discuss tint, colour and lens options based on your prescription and schedule."],
+  ["Products & lenses", "Do you make progressive or photochromic lenses?", "Yes. We offer both, with several options depending on prescription, comfort needs and budget."],
+  ["Products & lenses", "Which lens brands do you use?", "We work with a considered range of lens makers. Ask us about current brands and warranties for the option recommended to you."],
+  ["Products & lenses", "Do you have frames for larger faces?", "Yes, we keep varied shapes and widths and will help check bridge, temple and overall fit."],
+  ["Pricing & payment", "How much do frames and lenses cost?", "Clear single-vision lenses start from 336,000 VND and many frames are 1,000,000–2,000,000 VND. Final price depends on your choices."],
+  ["Pricing & payment", "Do you accept cash and cards?", "Demo information: payment methods will be confirmed before launch. Please message the store for the latest details."],
+  ["Pricing & payment", "Can I get a quotation before ordering?", "Absolutely. We confirm the complete price before starting any work."],
+  ["Pricing & payment", "Are there any hidden fees?", "No. Any optional upgrades or delivery costs are explained before you decide."],
+  ["Travellers", "Do your staff speak English?", "Yes. Our team regularly helps international visitors in English."],
+  ["Travellers", "Can you ship the glasses internationally?", "International shipping can be arranged to many destinations. Cost and delivery time vary by country."],
+  ["Travellers", "What happens if I leave Hanoi before the glasses are ready?", "We can discuss hotel handover, collection by a friend or international shipping before you confirm the order."],
+  ["Travellers", "Can a friend collect the glasses for me?", "Yes. Let us know their name and contact details so we can prepare a smooth handover."],
+  ["Travellers", "What if I have trouble adapting after leaving Vietnam?", "Message us. We will listen, review the information available and explain the most practical next step." ]
+];

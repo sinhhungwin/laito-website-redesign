@@ -1,0 +1,29 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; color: var(--color-text); background: var(--color-background); font-family: var(--font-body); line-height: 1.65; }
+body.menu-open { overflow: hidden; }
+h1, h2, h3, h4 { color: var(--color-ink); font-family: var(--font-heading); font-weight: 600; line-height: 1.1; letter-spacing: -.025em; }
+h1 { font-size: clamp(2.65rem, 6vw, 5.6rem); }
+h2 { font-size: clamp(2.1rem, 4vw, 3.75rem); }
+h3 { font-size: clamp(1.35rem, 2vw, 1.75rem); }
+p { margin-bottom: 1.25rem; }
+a { color: var(--color-accent-dark); text-underline-offset: 3px; }
+img { display: block; max-width: 100%; }
+:focus-visible { outline: 3px solid var(--color-accent); outline-offset: 3px; }
+.skip-link { position: fixed; z-index: 2000; top: 8px; left: 8px; padding: .65rem 1rem; color: #fff; background: var(--color-ink); transform: translateY(-150%); }
+.skip-link:focus { transform: none; }
+.site-container { width: min(calc(100% - 2rem), var(--container-width)); margin-inline: auto; }
+.narrow { width: min(100%, var(--container-narrow)); margin-inline: auto; }
+.section { padding-block: 7rem; }
+.section-soft { background: var(--color-background-soft); }
+.section-white { background: var(--color-surface); }
+.eyebrow { margin-bottom: 1rem; color: var(--color-accent-dark); font-size: .78rem; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; }
+.lead-copy { max-width: 720px; color: var(--color-muted); font-size: clamp(1.05rem, 2vw, 1.25rem); }
+.muted { color: var(--color-muted); }
+.icon-circle { display: inline-grid; width: 48px; height: 48px; place-items: center; border-radius: 50%; color: var(--color-accent-dark); background: var(--color-accent-soft); font-size: 1.2rem; }
+.placeholder-photo { position: relative; display: grid; min-height: 360px; overflow: hidden; place-items: end start; padding: 1.5rem; border-radius: var(--radius-large); color: #fff; background: linear-gradient(140deg, rgba(32,32,30,.08), rgba(32,32,30,.58)), radial-gradient(circle at 25% 20%, #dba17e, #8e755f 48%, #39483e); box-shadow: var(--shadow-soft); }
+.placeholder-photo::before { content: "LAITO"; position: absolute; top: 12%; right: -3%; color: rgba(255,255,255,.16); font-family: var(--font-heading); font-size: 7rem; }
+.photo-note { position: relative; max-width: 290px; margin: 0; color: rgba(255,255,255,.92); font-size: .82rem; }
+.announcement { padding: .48rem 1rem; color: #fff; background: var(--color-success); text-align: center; font-size: .82rem; }
+.announcement span + span::before { content: "\00b7"; margin-inline: .65rem; opacity: .6; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; } }
